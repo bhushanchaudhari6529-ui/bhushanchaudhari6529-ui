@@ -40,11 +40,10 @@ BCA Graduate passionate about Cloud Computing and DevOps.
 | AWS EC2 Website | Website Deployment |
 | S3 Portfolio Website | S3 Static Website Hosting |
 
-## GitHub Statistics
+## GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhushanchoudhari6529-ui&show_icons=true&theme=default" />
-</p>
+I continuously work on improving my skills through hands-on cloud projects, coding practice and DevOps learning.
+
 
 ## Connect With Me
 
