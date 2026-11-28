@@ -1,93 +1,57 @@
-<h1 align="center">Hi 👋, I'm Bhushan Chaudhari</h1>
+<h1 align="center">Bhushan Chaudhari</h1>
 
-<h3 align="center">AWS Cloud & DevOps Engineer | Cloud Enthusiast</h3>
+<h3 align="center">Cloud & DevOps Engineer</h3>
 
 <p align="center">
-  Building, Learning and Deploying Cloud Infrastructure 🚀
+  AWS Cloud | Linux | Docker | Kubernetes | CI/CD
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 BCA Graduate with 7.86 CGPA.
-- ☁️ Interested in AWS Cloud Computing.
-- 🚀 Learning and practicing DevOps technologies.
-- 🐧 Working with Linux, Git and GitHub.
-- 🐳 Practicing Docker, Kubernetes and CI/CD.
-- 🎯 Focused on building real-world cloud projects.
+BCA Graduate passionate about Cloud Computing and DevOps.
 
----
+- Building hands-on AWS Cloud projects.
+- Learning and practicing DevOps tools.
+- Exploring Cloud Infrastructure and Automation.
+- Interested in scalable and highly available systems.
+- Continuously improving through practical learning.
 
-## ☁️ AWS Cloud Skills
+## Technical Skills
 
-- Amazon EC2
-- Amazon S3
-- Amazon VPC
-- AWS IAM
-- Amazon RDS
-- AWS Lambda
-- API Gateway
-- DynamoDB
-- Amazon SQS
-- CloudFront
-- Route 53
-- Application Load Balancer
-- Auto Scaling
+**Cloud:** AWS, EC2, S3, VPC, IAM, RDS, Lambda, CloudFront
 
----
+**DevOps:** Docker, Kubernetes, Jenkins, GitHub Actions, CI/CD
 
-## ⚙️ DevOps & Tools
+**Operating Systems:** Linux
 
-- Linux
-- Git & GitHub
-- Docker
-- Kubernetes
-- Jenkins
-- GitHub Actions
-- CI/CD
-- Networking
-- Python
+**Programming:** Python (Basic)
 
----
+**Version Control:** Git, GitHub
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 1. AWS WordPress High Availability
-High Availability WordPress deployment using EC2, RDS, ALB and Auto Scaling.
+| Project | Description |
+|---|---|
+| AWS WordPress High Availability | EC2, RDS, ALB, Auto Scaling |
+| Cloud Server Health Monitor | Python, Linux, AWS EC2 |
+| AWS VPC Peering | VPC Networking, Route Tables |
+| AWS EC2 Website | Website Deployment |
+| S3 Portfolio Website | S3 Static Website Hosting |
 
-### 2. AWS Cloud Server Health Monitor
-Python-based CPU, RAM and Disk monitoring on AWS EC2 Ubuntu.
-
-### 3. AWS VPC Peering Project
-Demonstrating VPC connectivity, route tables, subnets and security groups.
-
-### 4. AWS EC2 Website
-Website deployment using Amazon EC2.
-
-### 5. S3 Portfolio Website
-Static website hosting using Amazon S3.
-
----
-
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhushanchoudhari6529-ui&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=bhushanchoudhari6529-ui&show_icons=true&theme=default" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhushanchoudhari6529-ui&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🤝 Connect With Me
+## Connect With Me
 
 - GitHub: https://github.com/bhushanchoudhari6529-ui
 
 ---
 
 <p align="center">
-  ⭐ Learning Every Day | Building My Cloud Career
+  Learning | Building | Improving
 </p>
