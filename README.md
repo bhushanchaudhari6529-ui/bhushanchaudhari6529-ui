@@ -52,5 +52,11 @@ I continuously work on improving my skills through hands-on cloud projects, codi
 ---
 
 <p align="center">
-  Learning | Building | Improving
+  Learning | Building | Improving---
+
+## Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,linux,git,github,python,terraform" />
+</p>
 </p>
